@@ -6,10 +6,12 @@ cut.json
 mix.json
 *.dat
 *.mp4
+!/demos/steal-the-tweet.mp4
+!/demos/querio.mp4
 *.mov
 *.webm
 *.wav
-!assets/studio/foley/*.wav
+!/skills/launch-cut/assets/studio/foley/*.wav
 *.log
 .env
 .env.*

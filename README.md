@@ -2,6 +2,16 @@
 
 Turn a public product URL into a **10-second launch video** with your coding agent. Launch Cut captures the site, builds a short story around a real product interaction, and renders a 1080p MP4 with timed sound effects.
 
+## Watch the demos
+
+Click a preview to open the full video. Both cuts run for 10 seconds at 1080p and 60 fps. Turn up the sound for the original music and timed effects.
+
+| Steal the Tweet · Zine | Querio · Console |
+| --- | --- |
+| [![What do I post? Open the Steal the Tweet video with audio](demos/steal-the-tweet.jpg)](demos/steal-the-tweet.mp4) | [![SQL interview tomorrow? Open the Querio video with audio](demos/querio.jpg)](demos/querio.mp4) |
+| Shuffle through tweet templates and turn a hook into a launch post. | Run a SQL query and watch 62 rows narrow to 28 matches. |
+| [Download MP4 with sound · 19.2 MB](https://github.com/Niranjan0524/launch-cut/raw/refs/heads/main/demos/steal-the-tweet.mp4) | [Download MP4 with sound · 7.2 MB](https://github.com/Niranjan0524/launch-cut/raw/refs/heads/main/demos/querio.mp4) |
+
 ## Install
 
 Use Node.js 22.20 or newer, npm, Git, and an agent that can run local commands. Open a terminal in the project where you want to make your video.
@@ -30,7 +40,7 @@ The agent chooses a direction and edits the story. You can also specify a mode i
 
 ## What you get
 
-The agent works in a new folder copied from `assets/studio`. The first run needs network access for dependencies, a headless browser, and the public site. Rendering runs locally.
+The agent works in a new folder copied from the [studio](skills/launch-cut/assets/studio). The first run needs network access for dependencies, a headless browser, and the public site. Rendering runs locally.
 
 | File | Purpose |
 | --- | --- |
@@ -43,4 +53,4 @@ Seven bundled effects work without a music service. For music, ask your agent to
 
 Use public pages and materials you have permission to feature. Check the captured screens and product claims before sharing your film. Keep private recordings, credentials and generated projects out of the skill folder.
 
-For the full workflow and renderer settings, see [SKILL.md](SKILL.md).
+For the full workflow and renderer settings, see [SKILL.md](skills/launch-cut/SKILL.md).
