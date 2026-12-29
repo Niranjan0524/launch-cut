@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch Cut"
+  short_description: "Make a 10-second launch film from a website"
+  default_prompt: "Use $launch-cut to analyze my product site and render a 10-second launch video."

@@ -1,0 +1,14 @@
+{
+  "name": "launch-cut-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scan": "node scan.mjs",
+    "preview": "node render.mjs preview",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@remotion/renderer": "4.0.549",
+    "playwright-core": "1.55.0"
+  }
+}
